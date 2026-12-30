@@ -1524,5 +1524,56 @@ footer:hover {
     }
 }
 
+/* =================================
+   PREMIUM BACK TO TOP BUTTON
+================================= */
+
+#topBtn {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+    color: #ffffff;
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 14px;
+
+    font-size: 23px;
+    font-weight: bold;
+
+    cursor: pointer;
+    z-index: 999;
+
+    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.3);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                background 0.3s ease;
+}
+
+#topBtn:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(139, 92, 246, 0.5);
+}
+
+#topBtn:active {
+    transform: scale(0.92);
+}
+
+@media (max-width: 600px) {
+    #topBtn {
+        width: 43px;
+        height: 43px;
+        right: 16px;
+        bottom: 16px;
+        font-size: 20px;
+    }
+}
+
 
 
