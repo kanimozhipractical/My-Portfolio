@@ -1333,6 +1333,65 @@ footer {
     background: transparent;
     border-color: #a78bfa;
 }
+/* PROJECT GRID RESPONSIVE DESIGN */
 
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    align-items: stretch;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.project-info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.project-info h3 {
+    min-height: 50px;
+}
+
+.project-info p {
+    line-height: 1.7;
+}
+
+.project-actions {
+    margin-top: auto;
+    padding-top: 15px;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+    .project-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .project-container {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .project-image {
+        height: 190px;
+    }
+
+    .project-info {
+        padding: 18px;
+    }
+
+    .project-info h3 {
+        min-height: auto;
+    }
+}
 
 
