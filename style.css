@@ -1178,5 +1178,25 @@ footer {
     }
 }
 
+/* FLOATING DEVELOPER CARD */
+.floating-card {
+    animation: cardFloat 3.5s ease-in-out infinite;
+    transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.floating-card:hover {
+    border-color: #a78bfa;
+    box-shadow: 0 12px 40px rgba(139, 92, 246, 0.3);
+}
+
+@keyframes cardFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
 
 
