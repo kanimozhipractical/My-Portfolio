@@ -1107,3 +1107,20 @@ footer {
 .hero h1 span {
     display: inline;
 }
+
+/* FORCE HERO NAME TO STAY IN ONE LINE */
+.hero-content h1 {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: baseline;
+    gap: 12px;
+    white-space: nowrap !important;
+    font-size: clamp(38px, 4.5vw, 64px) !important;
+    letter-spacing: -2px;
+}
+
+.hero-content h1 span {
+    display: inline !important;
+    white-space: nowrap !important;
+    font-size: inherit !important;
+}
