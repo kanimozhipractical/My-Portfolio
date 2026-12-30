@@ -1469,5 +1469,60 @@ footer {
     }
 }
 
+/* =================================
+   PREMIUM FOOTER DESIGN
+================================= */
+
+footer {
+    position: relative;
+    width: 100%;
+    margin-top: 50px;
+    padding: 35px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    text-align: center;
+    background: linear-gradient(180deg, #0b1122, #080b18);
+    border-top: 1px solid rgba(167, 139, 250, 0.2);
+    box-sizing: border-box;
+}
+
+footer p {
+    margin: 0;
+    color: #a5aec2;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+footer p:first-child {
+    color: #d1d5e5;
+}
+
+footer p:last-child {
+    color: #a78bfa;
+    letter-spacing: 0.5px;
+}
+
+footer p:last-child::after {
+    content: " ✨";
+}
+
+footer:hover {
+    border-top-color: rgba(167, 139, 250, 0.5);
+}
+
+@media (max-width: 600px) {
+    footer {
+        padding: 28px 15px;
+        margin-top: 35px;
+    }
+
+    footer p {
+        font-size: 12px;
+    }
+}
+
 
 
