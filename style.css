@@ -1575,5 +1575,78 @@ footer:hover {
     }
 }
 
+/* =================================
+   PREMIUM GLASS NAVBAR
+================================= */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    width: 100%;
+    padding: 16px 6%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: rgba(8, 11, 24, 0.82);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border-bottom: 1px solid rgba(167, 139, 250, 0.2);
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+nav a {
+    position: relative;
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -7px;
+    width: 0;
+    height: 2px;
+
+    background: linear-gradient(90deg, #a78bfa, #3b82f6);
+    border-radius: 5px;
+
+    transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+nav .logo {
+    color: #ffffff;
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+nav .logo::after {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    nav {
+        padding: 14px 5%;
+    }
+}
+
 
 
