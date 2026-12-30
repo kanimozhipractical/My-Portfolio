@@ -1112,5 +1112,28 @@ footer {
     font-size: inherit;
 }
 
+/* PREMIUM BUTTON HOVER EFFECT */
+.hero-buttons .btn {
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease,
+                background 0.3s ease;
+}
+
+.hero-buttons .btn:hover {
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 8px 28px rgba(139, 92, 246, 0.45);
+}
+
+.hero-buttons .btn:active {
+    transform: scale(0.97);
+}
+
+/* Resume button hover */
+.hero-buttons .resume-btn:hover {
+    background: linear-gradient(100deg, #8b5cf6, #3b82f6);
+    border-color: transparent;
+}
+
 
 
