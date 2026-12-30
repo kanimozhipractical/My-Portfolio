@@ -1,4 +1,5 @@
 
+
 // Mobile navigation
 const menuBtn = document.getElementById("menuBtn");
 const navLinks = document.getElementById("navLinks");
@@ -11,6 +12,24 @@ menuBtn.addEventListener("click", () => {
 
     document.body.classList.toggle("menu-open", isOpen);
 });
+
+// Close mobile menu after clicking a navigation link
+const navigationItems = navLinks.querySelectorAll("a");
+
+navigationItems.forEach(link => {
+    link.addEventListener("click", () => {
+        navLinks.classList.remove("active");
+
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.textContent = "☰";
+
+        document.body.classList.remove("menu-open");
+    });
+});
+
+// Automatic copyright year
+document.getElementById("year").textContent =
+    new Date().getFullYear();
 
 // Automatic copyright year
 document.getElementById("year").textContent =
