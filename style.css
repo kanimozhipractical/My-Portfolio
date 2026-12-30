@@ -802,3 +802,250 @@ footer {
         transform: none;
     }
 }
+
+/* =====================================
+   NEW PREMIUM HERO DESIGN
+===================================== */
+
+.hero {
+    max-width: 1250px;
+    min-height: 90vh;
+    padding: 100px 7%;
+    gap: 70px;
+    overflow: hidden;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 620px;
+}
+
+.hero-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 17px;
+    border: 1px solid rgba(167,139,250,.35);
+    background: rgba(139,92,246,.10);
+    color: #c4b5fd;
+    border-radius: 30px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    background: #4ade80;
+    border-radius: 50%;
+    box-shadow: 0 0 12px #4ade80;
+}
+
+.hero-intro {
+    color: #a5aec2;
+    font-size: 23px;
+    margin-top: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(55px, 7vw, 82px);
+    line-height: 1.1;
+    font-weight: 800;
+    margin: 8px 0 15px;
+    letter-spacing: -3px;
+}
+
+.hero h1 span {
+    display: block;
+    background: linear-gradient(
+        90deg,
+        #a78bfa,
+        #60a5fa,
+        #c084fc
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero h2 {
+    font-size: 21px;
+    color: #c4b5fd;
+}
+
+.hero-description {
+    font-size: 15px;
+    line-height: 1.9;
+    margin-top: 20px;
+}
+
+.hero-buttons {
+    gap: 12px;
+}
+
+.hero-buttons .btn {
+    padding: 13px 19px;
+    border-radius: 30px;
+}
+
+.resume-btn {
+    background: transparent;
+    border-color: rgba(96,165,250,.6);
+}
+
+.hero-social {
+    display: flex;
+    gap: 28px;
+    margin-top: 25px;
+    color: #a5aec2;
+    font-size: 14px;
+}
+
+.hero-social a:hover {
+    color: #a78bfa;
+}
+
+/* HERO VISUAL */
+
+.hero-visual {
+    flex: 1;
+    min-width: 280px;
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.hero-glow {
+    position: absolute;
+    width: 340px;
+    height: 340px;
+    background: #8b5cf6;
+    filter: blur(110px);
+    opacity: .22;
+    border-radius: 50%;
+}
+
+.hero-visual .hero-image {
+    position: relative;
+    width: 320px;
+    height: 380px;
+    border-radius: 45% 45% 25% 25%;
+    padding: 5px;
+    background: linear-gradient(
+        145deg,
+        #a78bfa,
+        #3b82f6,
+        #c084fc
+    );
+    box-shadow: 0 0 65px rgba(139,92,246,.3);
+    z-index: 2;
+}
+
+.hero-visual .hero-image img {
+    border: 0;
+    border-radius: 45% 45% 25% 25%;
+    object-fit: cover;
+}
+
+.floating-card {
+    position: absolute;
+    bottom: 35px;
+    left: -5px;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 20px;
+    background: rgba(20,25,48,.92);
+    border: 1px solid rgba(167,139,250,.4);
+    border-radius: 14px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 10px 35px #0005;
+}
+
+.floating-card > span {
+    font-size: 25px;
+    color: #a78bfa;
+}
+
+.floating-card strong,
+.floating-card small {
+    display: block;
+}
+
+.floating-card strong {
+    font-size: 13px;
+}
+
+.floating-card small {
+    font-size: 10px;
+    color: #a5aec2;
+}
+
+.hero-decoration {
+    position: absolute;
+    top: 35px;
+    right: 0;
+    color: rgba(167,139,250,.16);
+    font-size: 65px;
+    font-weight: 800;
+    letter-spacing: -4px;
+}
+
+/* MOBILE */
+
+@media(max-width: 768px) {
+
+    .hero {
+        padding: 65px 6%;
+        gap: 20px;
+    }
+
+    .hero h1 {
+        font-size: 58px;
+        letter-spacing: -2px;
+    }
+
+    .hero-visual {
+        width: 100%;
+        min-height: 340px;
+        min-width: 0;
+    }
+
+    .hero-visual .hero-image {
+        width: 245px;
+        height: 290px;
+    }
+
+    .floating-card {
+        left: 0;
+        bottom: 5px;
+    }
+
+    .hero-decoration {
+        right: 0;
+        top: 0;
+        font-size: 45px;
+    }
+
+    .hero-social {
+        justify-content: center;
+    }
+}
+
+@media(max-width: 400px) {
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero-tag {
+        font-size: 9px;
+    }
+
+    .floating-card {
+        padding: 10px;
+    }
+}
