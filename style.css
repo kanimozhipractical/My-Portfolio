@@ -1097,30 +1097,20 @@ footer {
     }
 }
 
-/* HERO NAME ALIGNMENT */
-.hero h1 {
-    font-size: clamp(46px, 5vw, 68px);
-    letter-spacing: -2px;
-    white-space: nowrap;
-}
 
-.hero h1 span {
-    display: inline;
-}
-
-/* FORCE HERO NAME TO STAY IN ONE LINE */
+/* FINAL HERO NAME FIX */
 .hero-content h1 {
-    display: flex !important;
-    flex-wrap: nowrap !important;
-    align-items: baseline;
-    gap: 12px;
-    white-space: nowrap !important;
+    display: block !important;
     font-size: clamp(38px, 4.5vw, 64px) !important;
+    line-height: 1.2;
     letter-spacing: -2px;
+    white-space: normal;
 }
 
 .hero-content h1 span {
     display: inline !important;
-    white-space: nowrap !important;
-    font-size: inherit !important;
+    font-size: inherit;
 }
+
+
+
