@@ -1096,3 +1096,14 @@ footer {
         justify-content: center;
     }
 }
+
+/* HERO NAME ALIGNMENT */
+.hero h1 {
+    font-size: clamp(46px, 5vw, 68px);
+    letter-spacing: -2px;
+    white-space: nowrap;
+}
+
+.hero h1 span {
+    display: inline;
+}
