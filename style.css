@@ -1049,3 +1049,50 @@ footer {
         padding: 10px;
     }
 }
+
+/* HERO DESKTOP ALIGNMENT FIX */
+.hero {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    text-align: left;
+    gap: 60px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 620px;
+    text-align: left;
+}
+
+.hero-visual {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.hero-social {
+    justify-content: flex-start;
+}
+
+/* MOBILE ALIGNMENT */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column-reverse !important;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-social {
+        justify-content: center;
+    }
+}
