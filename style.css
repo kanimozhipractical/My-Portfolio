@@ -1198,5 +1198,36 @@ footer {
     }
 }
 
+/* ANIMATED HERO BACKGROUND GLOW */
+.hero::before {
+    animation: glowMove 7s ease-in-out infinite alternate;
+}
+
+.hero-glow {
+    animation: glowPulse 5s ease-in-out infinite alternate;
+}
+
+@keyframes glowMove {
+    from {
+        transform: translate(0, 0);
+        opacity: 0.12;
+    }
+    to {
+        transform: translate(80px, 40px);
+        opacity: 0.25;
+    }
+}
+
+@keyframes glowPulse {
+    from {
+        transform: scale(0.85);
+        opacity: 0.15;
+    }
+    to {
+        transform: scale(1.15);
+        opacity: 0.3;
+    }
+}
+
 
 
