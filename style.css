@@ -1393,5 +1393,42 @@ footer {
         min-height: auto;
     }
 }
+/* CONTACT SECTION ALIGNMENT FIX */
 
+#contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    text-align: center;
+    margin: 0 auto;
+    padding: 80px 20px;
+    box-sizing: border-box;
+}
+
+#contact .section-title {
+    width: 100%;
+    text-align: center;
+}
+
+#contact .contact-card {
+    width: 100%;
+    max-width: 700px;
+    margin: 25px auto 0;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+#contact .hero-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+footer {
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+}
 
