@@ -1648,5 +1648,28 @@ nav .logo::after {
     }
 }
 
+/* NAVIGATION SCROLL FIX */
+
+html {
+    scroll-behavior: smooth !important;
+    scroll-padding-top: 90px;
+}
+
+#home,
+#about,
+#education,
+#skills,
+#internship,
+#certificates,
+#projects,
+#contact {
+    scroll-margin-top: 90px;
+}
+
+#contact {
+    position: relative;
+    display: block;
+}
+
 
 
