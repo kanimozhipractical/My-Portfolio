@@ -1720,6 +1720,107 @@ html {
     position: relative;
     display: block;
 }
+/* ========================================
+   PREMIUM ABOUT SECTION
+======================================== */
 
+.about-wrapper {
+    max-width: 950px;
+    margin: 35px auto 0;
+}
+
+.about-card {
+    position: relative;
+    padding: 40px;
+    background: linear-gradient(145deg, #151d35, #0b1122);
+    border: 1px solid rgba(167, 139, 250, 0.25);
+    border-radius: 22px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.2);
+    transition: all 0.35s ease;
+}
+
+.about-card:hover {
+    transform: translateY(-6px);
+    border-color: #a78bfa;
+    box-shadow: 0 20px 50px rgba(139, 92, 246, 0.18);
+}
+
+.about-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #a78bfa;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+}
+
+.about-dot {
+    width: 8px;
+    height: 8px;
+    background: #22c55e;
+    border-radius: 50%;
+    box-shadow: 0 0 12px #22c55e;
+}
+
+.about-card h3 {
+    color: #ffffff;
+    font-size: 30px;
+    line-height: 1.4;
+    margin-bottom: 22px;
+}
+
+.about-card h3 span {
+    display: block;
+    background: linear-gradient(90deg, #a78bfa, #60a5fa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.about-card p {
+    color: #a5aec2;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 16px;
+}
+
+.about-interests {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.about-interests span {
+    padding: 9px 15px;
+    color: #c4b5fd;
+    font-size: 12px;
+    font-weight: 600;
+    background: rgba(139, 92, 246, 0.12);
+    border: 1px solid rgba(167, 139, 250, 0.25);
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+.about-interests span:hover {
+    color: #ffffff;
+    background: rgba(139, 92, 246, 0.3);
+    transform: translateY(-3px);
+}
+
+@media (max-width: 600px) {
+    .about-card {
+        padding: 25px 20px;
+    }
+
+    .about-card h3 {
+        font-size: 24px;
+    }
+
+    .about-card p {
+        font-size: 13px;
+    }
+}
 
 
