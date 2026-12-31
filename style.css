@@ -2217,3 +2217,137 @@ html {
     }
 }
 
+/* =====================================
+   PREMIUM INTERNSHIP SECTION
+===================================== */
+
+.internship-wrapper {
+    max-width: 850px;
+    margin: 40px auto 0;
+}
+
+.internship-card {
+    position: relative;
+    padding: 35px;
+    background: linear-gradient(145deg, #151d35, #0b1122);
+    border: 1px solid rgba(167, 139, 250, 0.25);
+    border-radius: 22px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+    transition: all 0.35s ease;
+}
+
+.internship-card:hover {
+    transform: translateY(-7px);
+    border-color: #a78bfa;
+    box-shadow: 0 20px 45px rgba(139, 92, 246, 0.2);
+}
+
+.internship-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.internship-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    background: rgba(139, 92, 246, 0.13);
+    border: 1px solid rgba(167, 139, 250, 0.25);
+    border-radius: 16px;
+}
+
+.internship-status {
+    padding: 8px 13px;
+    color: #86efac;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    background: rgba(34, 197, 94, 0.1);
+    border: 1px solid rgba(34, 197, 94, 0.2);
+    border-radius: 20px;
+}
+
+.internship-category {
+    display: inline-block;
+    color: #60a5fa;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 13px;
+}
+
+.internship-card h3 {
+    color: #ffffff;
+    font-size: 24px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.internship-card h4 {
+    color: #a5aec2;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.internship-card h4 span {
+    color: #c4b5fd;
+    font-weight: 700;
+}
+
+.internship-card p {
+    color: #a5aec2;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.internship-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.internship-skills span {
+    padding: 9px 14px;
+    color: #c4b5fd;
+    font-size: 11px;
+    font-weight: 600;
+    background: rgba(139, 92, 246, 0.12);
+    border: 1px solid rgba(167, 139, 250, 0.25);
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.internship-skills span:hover {
+    color: #ffffff;
+    background: rgba(139, 92, 246, 0.3);
+    transform: translateY(-3px);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+    .internship-card {
+        padding: 25px 20px;
+    }
+
+    .internship-card h3 {
+        font-size: 20px;
+    }
+
+    .internship-card p {
+        font-size: 13px;
+    }
+
+    .internship-status {
+        font-size: 9px;
+    }
+}
+
