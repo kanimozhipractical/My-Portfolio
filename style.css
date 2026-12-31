@@ -78,15 +78,9 @@ header {
     align-items: center;
 position: relative;
 z-index: 1000;
-    background: rgba(17, 23, 42, 0.88);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
-
-    border: 1px solid rgba(167, 139, 250, 0.22);
-    border-radius: 18px;
-
-    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
-}
+   background: rgba(17, 23, 42, 0.96);
+border: 1px solid rgba(167, 139, 250, 0.4);
+box-shadow: 0 8px 30px rgba(139, 92, 246, 0.18);
 
 /* Gradient Logo */
 .logo {
