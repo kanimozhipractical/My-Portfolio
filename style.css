@@ -2507,3 +2507,69 @@ html {
     }
 }
 
+/* =====================================
+   PREMIUM FOOTER
+===================================== */
+
+.premium-footer {
+    margin-top: 80px;
+    padding: 45px 20px 30px;
+    background: linear-gradient(180deg, #0b1122, #080b18);
+    border-top: 1px solid rgba(167, 139, 250, 0.25);
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.footer-content h3 {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.footer-content h3 span {
+    background: linear-gradient(90deg, #a78bfa, #60a5fa);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.footer-role {
+    color: #a5aec2;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.footer-divider {
+    width: 70px;
+    height: 3px;
+    margin: 0 auto 25px;
+    background: linear-gradient(90deg, #a78bfa, #60a5fa);
+    border-radius: 10px;
+}
+
+.footer-copyright {
+    color: #cbd5e1;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.footer-credit {
+    color: #a5aec2;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    .premium-footer {
+        padding: 35px 15px 25px;
+        margin-top: 55px;
+    }
+
+    .footer-content h3 {
+        font-size: 22px;
+    }
+}
+
