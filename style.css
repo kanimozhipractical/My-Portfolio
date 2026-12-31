@@ -1822,5 +1822,21 @@ html {
         font-size: 13px;
     }
 }
+/* ABOUT CARD ANIMATION */
 
+.about-card {
+    animation: aboutFadeUp 0.8s ease both;
+}
+
+@keyframes aboutFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
 
