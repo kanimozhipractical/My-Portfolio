@@ -2745,3 +2745,31 @@ html {
         gap: 18px;
     }
 }
+/* PREMIUM SKILL TAGS */
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.skill-tags span {
+    display: inline-block;
+    padding: 9px 16px;
+    color: #c4b5fd;
+    font-size: 13px;
+    font-weight: 500;
+    background: rgba(139, 92, 246, 0.12);
+    border: 1px solid rgba(167, 139, 250, 0.3);
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.skill-tags span:hover {
+    color: #ffffff;
+    background: linear-gradient(90deg, #8b5cf6, #3b82f6);
+    border-color: transparent;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 18px rgba(139, 92, 246, 0.3);
+}
