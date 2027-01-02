@@ -552,17 +552,38 @@
             <span>JavaScript</span>
         </div>
 
-        <div class="project-actions">
-            <a href="https://kanimozhipractical.github.io/Spice-Garden/"
-               target="_blank" rel="noopener noreferrer" class="btn">
-                Live Demo ↗
-            </a>
+       <div class="project-actions">
+    <a href="https://kanimozhipractical.github.io/Spice-Garden/"
+       target="_blank" rel="noopener noreferrer" class="btn">
+        Live Demo ↗
+    </a>
 
-            <a href="https://github.com/kanimozhipractical/Spice-Garden"
-               target="_blank" rel="noopener noreferrer" class="btn project-github">
-                GitHub Code ↗
-            </a>
-        </div>
+    <a href="https://github.com/kanimozhipractical/Spice-Garden"
+       target="_blank" rel="noopener noreferrer" class="btn project-github">
+        GitHub Code ↗
+    </a>
+
+    <button class="btn project-details-btn"
+            onclick="toggleProjectDetails('spice-details', this)">
+        View Details +
+    </button>
+</div>
+
+<div class="project-details" id="spice-details" hidden>
+    <h4>Project Overview</h4>
+    <p>A restaurant website designed to showcase food items and provide a smooth browsing experience.</p>
+
+    <h4>Key Features</h4>
+    <ul>
+        <li>Food menu display</li>
+        <li>Restaurant image gallery</li>
+        <li>Table booking option</li>
+        <li>Responsive website design</li>
+    </ul>
+
+    <h4>Technologies Used</h4>
+    <p>HTML, CSS, JavaScript</p>
+</div>
     </div>
 </div>
 
@@ -814,5 +835,18 @@
 <button id="topBtn" aria-label="Back to top">↑</button>
 
 <script src="script.js"></script>
+    <script>
+function toggleProjectDetails(id, button) {
+    const details = document.getElementById(id);
+
+    if (details.hidden) {
+        details.hidden = false;
+        button.textContent = "Hide Details −";
+    } else {
+        details.hidden = true;
+        button.textContent = "View Details +";
+    }
+}
+</script>
 </body>
 </html>
